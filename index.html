@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merva Reč — Junior Software Developer</title>
+  <meta name="description" content="Portfolio of Merva Reč — Software Engineering student and junior full-stack developer (ASP.NET Core, Django REST Framework, React)." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231e3a5f'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ffffff'>MR</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    document.documentElement.setAttribute("data-theme",
+      localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+  </script>
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo">Merva<span>.</span></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="burger" aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="eyebrow">Hi, I'm</p>
+          <h1 class="hero__name">Merva Reč</h1>
+          <p class="hero__role">
+            <span class="mono">&gt;</span> <span id="typed">Junior Software Developer</span><span class="caret">|</span>
+          </p>
+          <p class="hero__lead">
+            Fourth-year Software Engineering student who builds full-stack web apps end to end —
+            from database design and REST APIs in <strong>ASP.NET Core</strong> and
+            <strong>Django REST Framework</strong> to <strong>React</strong> frontends.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View my work</a>
+            <a href="assets/Merva_Rec_CV.pdf" class="btn btn--ghost" download>Download CV</a>
+          </div>
+          <div class="hero__social">
+            <a href="https://github.com/recmerva" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 6 0C17.6 4.8 18.6 5.1 18.6 5.1c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/merva-rec-885863296" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+            </a>
+            <a href="mailto:reccmerva@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="photo">
+            <img src="assets/merva.jpg" alt="Portrait of Merva Reč" width="310" height="310" />
+          </div>
+          <div class="badge badge--1"><span class="dot"></span> Open to internships</div>
+          <div class="badge badge--2 mono">&lt;/&gt; full-stack</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="mono">01.</span> About me</h2>
+        <div class="about reveal">
+          <div class="about__text">
+            <p>
+              I'm a Software Engineering student at the <strong>State University of Novi Pazar</strong>,
+              currently in my fourth year. I enjoy owning a feature from the first table in the database
+              all the way to the button the user clicks.
+            </p>
+            <p>
+              Beyond code, I've spent years teaching and organising: tutoring programming one-on-one,
+              coordinating summer camps for 70 children, and running workshops for young people.
+              That taught me to explain clearly, plan carefully and work well in a team.
+            </p>
+            <p>
+              I'm looking for an <strong>internship or junior role</strong> where I can ship real code and grow fast.
+            </p>
+          </div>
+          <ul class="stats">
+            <li><span class="stats__num" data-count="3">0</span><span class="stats__label">full-stack projects</span></li>
+            <li><span class="stats__num" data-count="240">0</span><span class="stats__label">ECTS programme</span></li>
+            <li><span class="stats__num" data-count="70" data-suffix="+">0</span><span class="stats__label">kids at camps coordinated</span></li>
+            <li><span class="stats__num" data-count="3">0</span><span class="stats__label">languages spoken</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="mono">02.</span> Featured projects</h2>
+
+        <article class="project project--featured reveal">
+          <div class="project__head">
+            <div>
+              <p class="project__kicker">Featured · Full-stack</p>
+              <h3>eDnevnik — Electronic School Diary</h3>
+            </div>
+            <a class="project__link" href="https://github.com/recmerva/eDnevnik" target="_blank" rel="noopener">
+              GitHub
+              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+          <p class="project__desc">
+            A full-stack school diary for three roles — administrators, teachers and parents — with grades and
+            automatic averages, attendance, timetables, homework, reports and messaging.
+          </p>
+          <ul class="project__points">
+            <li>Designed the <strong>MySQL data model</strong> and the <strong>REST API</strong>.</li>
+            <li>Implemented <strong>role-based access control</strong>, CSRF protection, login-attempt limiting and activity logging.</li>
+            <li>Deployed on <strong>Render with Docker</strong>; now rebuilding the backend in Django REST Framework.</li>
+          </ul>
+          <ul class="tags">
+            <li>C#</li><li>ASP.NET Core 9</li><li>EF Core</li><li>MySQL</li><li>React</li>
+            <li>TypeScript</li><li>Docker</li><li>Python</li><li>Django REST</li>
+          </ul>
+        </article>
+
+        <div class="projects-grid">
+          <article class="project reveal">
+            <div class="project__head">
+              <div>
+                <p class="project__kicker">Marketplace <span class="pill">in development</span></p>
+                <h3>RetroFit</h3>
+              </div>
+              <a class="project__link" href="https://github.com/recmerva/RetroFit" target="_blank" rel="noopener">
+                GitHub
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">
+              A second-hand marketplace where users register, list items, search and filter listings,
+              and contact sellers safely.
+            </p>
+            <ul class="tags"><li>React</li><li>C# / .NET</li><li>MySQL</li></ul>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__head">
+              <div>
+                <p class="project__kicker">E-commerce frontend</p>
+                <h3>Šapa — Pet Shop</h3>
+              </div>
+              <a class="project__link" href="https://github.com/recmerva/pet" target="_blank" rel="noopener">
+                GitHub
+                <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <p class="project__desc">
+              Pet shop web app with a catalogue, filters, cart, wishlist, coupon codes and checkout —
+              all state kept in Local Storage.
+            </p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Local Storage</li></ul>
+          </article>
+        </div>
+
+        <p class="more reveal">
+          More on <a href="https://github.com/recmerva" target="_blank" rel="noopener">github.com/recmerva →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="mono">03.</span> Skills</h2>
+        <div class="skills">
+          <div class="skill-card reveal">
+            <h3>Languages</h3>
+            <ul class="tags"><li>C#</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>C</li><li>C++</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Backend</h3>
+            <ul class="tags"><li>ASP.NET Core Web API</li><li>.NET</li><li>Entity Framework Core</li><li>Django REST Framework</li><li>REST APIs</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Frontend</h3>
+            <ul class="tags"><li>React</li><li>Vite</li><li>HTML5</li><li>CSS3</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Databases</h3>
+            <ul class="tags"><li>MySQL</li><li>Relational data modelling</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Mobile</h3>
+            <ul class="tags"><li>Swift</li><li>SwiftUI (iOS)</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Tools</h3>
+            <ul class="tags"><li>Git</li><li>GitHub</li><li>Docker</li><li>Render</li><li>Figma</li></ul>
+          </div>
+          <div class="skill-card skill-card--wide reveal">
+            <h3>Concepts</h3>
+            <ul class="tags"><li>OOP</li><li>MVC architecture</li><li>RESTful API design</li><li>Role-based access control</li><li>Web security (CSRF, rate limiting)</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="mono">04.</span> Experience &amp; education</h2>
+
+        <div class="two-col">
+          <div>
+            <h3 class="col-title reveal">Experience &amp; volunteering</h3>
+            <ol class="timeline">
+              <li class="reveal">
+                <span class="timeline__date">2026 — present</span>
+                <h4>Smart Decisions: Humans or AI?</h4>
+                <p class="timeline__org">Programme</p>
+                <p>Programme on human vs. AI decision-making, with team projects and competitions.</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">2026</span>
+                <h4>Volunteer</h4>
+                <p class="timeline__org">Data Science Conference Europe (DSC Europe)</p>
+                <p>Helped organise and run the conference, with access to all talks, workshops and networking events on AI, ML and data engineering.</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">2024</span>
+                <h4>Private Programming Tutor</h4>
+                <p class="timeline__org">Freelance · Novi Pazar</p>
+                <p>Taught programming fundamentals and problem-solving one-on-one, adapting to each student's level.</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">2023 — present</span>
+                <h4>Volunteer</h4>
+                <p class="timeline__org">Svetionik</p>
+                <p>Ran educational workshops for 30+ young people and helped organise aid for families in need.</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">2020 — present</span>
+                <h4>Volunteer Coordinator</h4>
+                <p class="timeline__org">Sahar Tutin</p>
+                <p>Coordinated educational summer camps for 70 children with diabetes and public health-screening events.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div>
+            <h3 class="col-title reveal">Education</h3>
+            <div class="edu-card reveal">
+              <span class="timeline__date">2022 — expected 2027</span>
+              <h4>B.Sc. Software Engineering</h4>
+              <p class="timeline__org">State University of Novi Pazar · 4th year · 240 ECTS</p>
+              <p class="edu-card__label">Relevant coursework</p>
+              <ul class="tags tags--small">
+                <li>Algorithms &amp; Data Structures</li><li>Software Engineering</li><li>Software Construction</li>
+                <li>Advanced Databases</li><li>Distributed Systems</li><li>Artificial Intelligence</li>
+                <li>Machine Learning</li><li>Data Protection</li>
+              </ul>
+            </div>
+
+            <h3 class="col-title reveal">Languages</h3>
+            <ul class="langs reveal">
+              <li><span>Bosnian / Serbian</span><span class="bar"><i style="--w:100%"></i></span><em>Native</em></li>
+              <li><span>English</span><span class="bar"><i style="--w:70%"></i></span><em>B1/B2</em></li>
+              <li><span>Turkish</span><span class="bar"><i style="--w:30%"></i></span><em>Basic</em></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner reveal">
+        <h2 class="section__title section__title--center"><span class="mono">05.</span> Let's work together</h2>
+        <p class="contact__lead">
+          I'm open to internships and junior developer roles. Whether you have an opportunity or just want to say hi,
+          my inbox is open.
+        </p>
+        <a href="mailto:reccmerva@gmail.com" class="btn btn--primary btn--lg">Say hello</a>
+        <ul class="contact__list">
+          <li>
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <a href="mailto:reccmerva@gmail.com">reccmerva@gmail.com</a>
+            <button class="copy" data-copy="reccmerva@gmail.com" aria-label="Copy email">Copy</button>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <span>Novi Pazar, Serbia</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" class="fill"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+            <a href="https://linkedin.com/in/merva-rec-885863296" target="_blank" rel="noopener">linkedin.com/in/merva-rec</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" class="fill"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 6 0C17.6 4.8 18.6 5.1 18.6 5.1c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+            <a href="https://github.com/recmerva" target="_blank" rel="noopener">github.com/recmerva</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Merva Reč · Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Email copied!</div>
+  <script src="script.js"></script>
+</body>
+</html>
