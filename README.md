@@ -44,10 +44,9 @@
 
 ## 📬 Contact
 
-📧 your.email@gmail.com
-💼 [LinkedIn](LINK)
-🐙 [GitHub](https://github.com/recmerva)
-
+📧 reccmerva@gmail.com
+💼 https://www.linkedin.com/in/merva-re%C4%8D-885863296/
+🐙https://www.instagram.com/recmerva/
 ---
 
 <p align="center">© 2026 Merva Reč</p>
